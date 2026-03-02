@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.modal-input {
+  @apply w-full bg-gray-100 border border-gray-200 rounded-lg px-4 py-3
+         text-sm outline-none focus:ring-2 focus:ring-blue-500 mb-3;
+}
